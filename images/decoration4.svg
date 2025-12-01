@@ -1,0 +1,12 @@
+<svg width="90" height="165" viewBox="0 0 90 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="44.3539" y1="7.06437e-08" x2="44.3539" y2="82.9617" stroke="#25600F" stroke-width="3.23227"/>
+<rect x="32.5776" y="64" width="24.8501" height="24" fill="#25600F"/>
+<mask id="mask0_222_2496" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="75" width="90" height="90">
+<circle cx="44.5335" cy="120.313" r="44.5335" fill="#B1D5FF"/>
+</mask>
+<g mask="url(#mask0_222_2496)">
+<circle cx="44.5335" cy="120.313" r="44.5335" fill="#D32222"/>
+<ellipse cx="47.9456" cy="117.08" rx="45.4314" ry="44.5335" fill="#941313"/>
+<circle cx="50.6395" cy="111.693" r="43.097" fill="#D32222"/>
+</g>
+</svg>

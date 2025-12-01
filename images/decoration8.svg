@@ -1,0 +1,15 @@
+<svg width="78" height="188" viewBox="0 0 78 188" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="38.2485" y1="7.06437e-08" x2="38.2485" y2="82.9617" stroke="#25600F" stroke-width="3.23227"/>
+<rect x="26.2026" y="64" width="24.8501" height="24" fill="#25600F"/>
+<mask id="mask0_222_2553" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="75" width="78" height="113">
+<ellipse cx="38.7873" cy="131.446" rx="38.7873" ry="56.0261" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_222_2553)">
+<ellipse cx="38.7873" cy="131.446" rx="38.7873" ry="56.0261" fill="#3182DE"/>
+<line y1="-5.56669" x2="136.581" y2="-5.56669" transform="matrix(-0.617938 -0.786227 -0.786227 0.617938 112.052 155.509)" stroke="#B1D5FF" stroke-width="11.1334"/>
+<line y1="-5.56669" x2="136.581" y2="-5.56669" transform="matrix(-0.617938 -0.786227 -0.786227 0.617938 100.918 173.824)" stroke="#B1D5FF" stroke-width="11.1334"/>
+<line y1="-5.56669" x2="136.581" y2="-5.56669" transform="matrix(-0.617938 -0.786227 -0.786227 0.617938 86.1938 187.472)" stroke="#B1D5FF" stroke-width="11.1334"/>
+<line y1="-5.56669" x2="136.581" y2="-5.56669" transform="matrix(-0.617938 -0.786227 -0.786227 0.617938 71.8286 201.837)" stroke="#B1D5FF" stroke-width="11.1334"/>
+<line y1="-5.56669" x2="136.581" y2="-5.56669" transform="matrix(-0.617938 -0.786227 -0.786227 0.617938 59.6172 220.153)" stroke="#B1D5FF" stroke-width="11.1334"/>
+</g>
+</svg>

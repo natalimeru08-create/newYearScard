@@ -1,0 +1,15 @@
+<svg width="78" height="188" viewBox="0 0 78 188" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="38.2489" y1="7.06437e-08" x2="38.2489" y2="82.9617" stroke="#25600F" stroke-width="3.23227"/>
+<rect x="25.9692" y="67" width="24.8501" height="24" fill="#25600F"/>
+<mask id="mask0_222_2466" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="75" width="78" height="113">
+<ellipse cx="38.7873" cy="131.446" rx="38.7873" ry="56.0261" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_222_2466)">
+<ellipse cx="38.7873" cy="131.446" rx="38.7873" ry="56.0261" fill="#D32222"/>
+<line x1="-28.7981" y1="152.069" x2="55.6002" y2="44.6856" stroke="#FFBBBB" stroke-width="11.1334"/>
+<line x1="-17.6653" y1="170.384" x2="66.733" y2="63.001" stroke="#FFBBBB" stroke-width="11.1334"/>
+<line x1="-2.94016" y1="184.032" x2="81.4581" y2="76.6485" stroke="#FFBBBB" stroke-width="11.1334"/>
+<line x1="11.4251" y1="198.397" x2="95.8233" y2="91.0137" stroke="#FFBBBB" stroke-width="11.1334"/>
+<line x1="23.6365" y1="216.713" x2="108.035" y2="109.33" stroke="#FFBBBB" stroke-width="11.1334"/>
+</g>
+</svg>

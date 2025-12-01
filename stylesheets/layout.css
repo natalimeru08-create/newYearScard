@@ -1,0 +1,436 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: white;
+}
+
+section {
+  margin: 2.08vw;
+}
+.block1 {
+  display: flex;
+  width: 95.8vw;
+  height: 14.2vw;
+}
+.card1 {
+  display: flex;
+  overflow: hidden;
+  background-color: #25600f;
+  width: 79.4vw;
+  height: 14.2vw;
+}
+
+.card2 {
+  background-color: #d32222;
+  width: 14.2vw;
+  height: 14.2vw;
+  margin-left: 2.08vw;
+}
+.block2 {
+  display: flex;
+  width: 95.8vw;
+  height: 105.2vw;
+}
+
+.card3 {
+  width: 14.2vw;
+  height: 72.8vw;
+  background-color: #3b8af8;
+  overflow: hidden;
+}
+.block3 {
+  width: 79.5vw;
+  height: 23.6vw;
+}
+.block4 {
+  display: flexbox;
+}
+.cards {
+  width: 79.5vw;
+  height: 23.6vw;
+  margin-left: 2.08vw;
+}
+.card4 {
+  position: relative;
+  background-color: #d32222;
+  width: 79.5vw;
+  height: 23.6vw;
+}
+.card5_7 {
+  display: flex;
+  margin-top: 2.08vw;
+  height: 14.2vw;
+}
+.card5 {
+  background-color: #25600f;
+  width: 14.2vw;
+  height: 14.2vw;
+}
+.card6 {
+  overflow: hidden;
+  display: flex;
+  background-color: #fffdd1;
+  width: 30.5vw;
+  height: 14.2vw;
+}
+.card7 {
+  display: flex;
+  overflow: hidden;
+  background-color: #d32222;
+  width: 30.5vw;
+  height: 30.5vw;
+}
+.card6,
+.card7 {
+  margin-left: 2.08vw;
+}
+.card8_10 {
+  display: flex;
+  margin-top: 2.08vw;
+}
+.card8 {
+  background-color: #ffa149;
+  overflow: hidden;
+  width: 46.8vw;
+  height: 30.8vw;
+}
+.card9 {
+  overflow: hidden;
+  background-color: #25600f;
+  margin-left: 2.08vw;
+  margin-top: 16.6vw;
+  width: 14.2vw;
+  height: 14.2vw;
+}
+.card10 {
+  margin-top: 16.6vw;
+  overflow: hidden;
+  background-color: #3b8af8;
+  margin-left: 2.08vw;
+  height: 46.8vw;
+  width: 14.2vw;
+}
+.card3_12 {
+  width: 14.2vw;
+}
+.card11 {
+  overflow: hidden;
+  display: flex;
+  background-color: #d32222;
+  width: 46.8vw;
+  width: 46.8vw;
+  height: 30.8vw;
+}
+.card11_12 {
+  margin-top: 2.08vw;
+  width: 79.4vw;
+  display: flex;
+}
+.card12 {
+  background-color: #fffdd1;
+  width: 30.5vw;
+  height: 30.5vw;
+  margin-left: 2.08vw;
+}
+.block3 {
+  display: flex;
+  width: 95.8vw;
+  height: 14.2vw;
+}
+.card13 {
+  background-color: #25600f;
+  width: 14.2vw;
+  height: 14.2vw;
+}
+.card14 {
+  overflow: hidden;
+  display: flex;
+  background-color: #25600f;
+  width: 79.4vw;
+  height: 14.2vw;
+  margin-left: 2.08vw;
+}
+
+.gifts {
+  width: 79.4vw;
+  height: 11.8vw;
+  margin-top: 2.4vw;
+  animation: running-animation 10s linear infinite;
+  white-space: nowrap;
+}
+.candy_1 {
+  width: 13.8vw;
+  height: 16.4vw;
+  animation: pad4 5s linear infinite;
+}
+.candy_2 {
+  width: 13.8vw;
+  height: 16.4vw;
+  margin-left: 3vw;
+  animation: pad4 5s linear infinite;
+}
+.candy_3 {
+  width: 13.8vw;
+  height: 16.4vw;
+  margin-left: 1vw;
+  animation: pad4 6s linear infinite;
+}
+.candy_4 {
+  width: 13.8vw;
+  height: 16.4vw;
+  margin-left: 5vw;
+  animation: pad4 6s linear infinite;
+}
+.sweets {
+  width: 14.9vw;
+  height: 14.2vw;
+  animation: rotateAndScale 4s ease-in-out infinite;
+}
+.snow_1 {
+  width: 7.2vw;
+  height: 7.2vw;
+  margin-top: -30vw;
+  animation: pad1 7s linear infinite;
+  animation-play-state: running;
+}
+.snow_1:hover {
+  animation-play-state: paused;
+}
+.snow_2 {
+  width: 7.2vw;
+  height: 7.2vw;
+  margin-left: 6vw;
+  animation: pad2 5s linear infinite;
+  animation-play-state: running;
+}
+.snow_2:hover {
+  animation-play-state: paused;
+}
+.snow_5 {
+  width: 7.2vw;
+  height: 7.2vw;
+  margin-left: 3vw;
+  animation: pad3 9s linear infinite;
+  animation-play-state: running;
+}
+.snow_5:hover {
+  animation-play-state: paused;
+}
+.snow_3 {
+  width: 7.2vw;
+  height: 7.2vw;
+  margin-left: 2vw;
+  animation: pad3 9s linear infinite;
+  animation-play-state: running;
+}
+.snow_3:hover {
+  animation-play-state: paused;
+}
+.snow_4 {
+  width: 7.2vw;
+  height: 7.2vw;
+  margin-left: 6vw;
+  animation: pad1 7s linear infinite;
+  animation-play-state: running;
+}
+.snow_4:hover {
+  animation-play-state: paused;
+}
+.two,
+.six {
+  font-size: 27vw;
+  color: #fffdd1;
+  margin-top: 2.08vw;
+  z-index: 2;
+}
+.two {
+  font-family: Imbue;
+  margin-left: 5.2vw;
+}
+.six {
+  font-family: Inclusive Sans;
+  margin-left: -2vw;
+}
+.star1 {
+  position: absolute;
+  margin-top: 4vw;
+  margin-left: 2vw;
+  z-index: 1;
+  width: 26.6vw;
+  height: 23.5vw;
+  animation: zoom-in-zoom-out 3s infinite;
+}
+.newYear {
+  margin-left: 2vw;
+  display: flex;
+  color: #fffdd1;
+  font-size: 25vw;
+  font-family: Imbue;
+}
+.newYear p {
+  margin-top: -1vw;
+}
+.newYear p:hover {
+  font-family: Inclusive Sans;
+}
+.W {
+  font-family: Inclusive Sans;
+}
+
+.gloves {
+  width: 79.4vw;
+  height: 11.8vw;
+  margin-top: 3.1vw;
+  animation: running-animation 10s linear infinite;
+  white-space: nowrap;
+}
+.tree {
+  position: absolute;
+  width: 30.6vw;
+  height: 30.6vw;
+}
+.circle1 {
+  position: absolute;
+  margin-top: 3vw;
+  margin-left: 8vw;
+  width: 4.7vw;
+  height: 4.7vw;
+  border-radius: 100%;
+  background-color: #d32222;
+  animation: zoom-in-zoom-out 3s infinite;
+}
+.circle2 {
+  position: absolute;
+  margin-top: 3.7vw;
+  margin-left: 19.7vw;
+  width: 2.6vw;
+  height: 2.6vw;
+  border-radius: 100%;
+  background-color: #3b8af8;
+  animation: zoom-in-zoom-out 3s infinite;
+}
+.circle3 {
+  position: absolute;
+  margin-top: 9.8vw;
+  margin-left: 14.2vw;
+  width: 2.6vw;
+  height: 2.6vw;
+  border-radius: 100%;
+  background-color: #eabdff;
+  animation: zoom-in-zoom-out 6s infinite;
+}
+.circle4 {
+  position: absolute;
+  margin-top: 12.8vw;
+  margin-left: 4.4vw;
+  width: 4.2vw;
+  height: 4.2vw;
+  border-radius: 100%;
+  background-color: #ff7398;
+  animation: zoom-in-zoom-out 5s infinite;
+}
+.circle5 {
+  position: absolute;
+  margin-top: 13vw;
+  margin-left: 23.3vw;
+  width: 4.7vw;
+  height: 4.7vw;
+  border-radius: 100%;
+  background-color: #fff73d;
+  animation: zoom-in-zoom-out 3s infinite;
+}
+.circle6 {
+  position: absolute;
+  margin-top: 23.4vw;
+  margin-left: 3.5vw;
+  width: 2.6vw;
+  height: 2.6vw;
+  border-radius: 100%;
+  background-color: #3b8af8;
+  animation: zoom-in-zoom-out 2s infinite;
+}
+.circle7 {
+  position: absolute;
+  margin-top: 19.7vw;
+  margin-left: 13.8vw;
+  width: 2.6vw;
+  height: 2.6vw;
+  border-radius: 100%;
+  background-color: #ffa149;
+  animation: zoom-in-zoom-out 5s infinite;
+}
+.circle8 {
+  position: absolute;
+  margin-top: 22.3vw;
+  margin-left: 22.3vw;
+  width: 4.7vw;
+  height: 4.7vw;
+  border-radius: 100%;
+  background-color: #d32222;
+  animation: zoom-in-zoom-out 2s infinite;
+}
+.dec_1,
+.dec_2,
+.dec_3,
+.dec_4,
+.dec_6,
+.dec_5,
+.dec_7,
+.dec_8,
+.dec_9 {
+  margin-left: 1.4vw;
+}
+.dec_1,
+.dec_3,
+.dec_5,
+.dec_8 {
+  width: 5.4vw;
+  height: 13vw;
+  animation: up 10s linear infinite;
+}
+.dec_2,
+.dec_4,
+.dec_6,
+.dec_9 {
+  width: 6.2vw;
+  height: 11.5vw;
+  animation: dwn 3s linear infinite;
+  white-space: nowrap;
+}
+.dec_7 {
+  width: 7.5vw;
+  height: 11.7vw;
+}
+
+.star2 {
+  z-index: 1;
+  position: absolute;
+  width: 28.6vw;
+  height: 17.8vw;
+  margin-top: 8.8vw;
+  margin-left: 9.6vw;
+  animation: zoom-in-zoom-out-2 4s infinite;
+}
+.box1 {
+  position: absolute;
+  z-index: 2;
+  width: 31.6vw;
+  height: 10vw;
+  margin-left: 7.6vw;
+  animation: open 6s linear infinite;
+}
+.box2 {
+  position: absolute;
+  z-index: 2;
+  width: 29vw;
+  height: 14vw;
+  margin-left: 8.8vw;
+  margin-top: 17vw;
+}
+.elf,
+.santa,
+.snoWman {
+  width: 14vw;
+  height: 14vw;
+}
